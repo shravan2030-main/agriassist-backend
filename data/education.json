@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding Bacterial Spot in Peppers",
+    "type": "article",
+    "disease": "Pepper Bell Bacterial Spot",
+    "content_url": "https://extension.umn.edu/diseases/bacterial-spot-pepper",
+    "description": "Comprehensive guide on identifying, managing, and preventing bacterial spot disease in bell peppers.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=400"
+  },
+  {
+    "id": 2,
+    "title": "How to Identify Potato Early Blight",
+    "type": "video",
+    "disease": "Potato Early Blight",
+    "content_url": "https://www.youtube.com/watch?v=oAKdi5z2dhY",
+    "description": "Visual guide showing how to spot early blight symptoms on potato plants and what immediate steps to take.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1518977676601-b53f82ber54?w=400"
+  },
+  {
+    "id": 3,
+    "title": "Late Blight Management in Potatoes",
+    "type": "article",
+    "disease": "Potato Late Blight",
+    "content_url": "https://www.apsnet.org/edcenter/disandpath/oomycete/pdlessons/Pages/LateBlight.aspx",
+    "description": "Learn about the devastating late blight disease that caused the Irish Potato Famine and how to manage it in modern farming.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1590165482129-1b8b27698780?w=400"
+  },
+  {
+    "id": 4,
+    "title": "Tomato Disease Identification Guide",
+    "type": "article",
+    "disease": "Tomato Bacterial Spot",
+    "content_url": "https://extension.umn.edu/diseases/bacterial-spot-tomato",
+    "description": "Complete guide for identifying bacterial diseases in tomatoes with high-quality images and treatment protocols.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=400"
+  },
+  {
+    "id": 5,
+    "title": "Managing Tomato Early Blight Organically",
+    "type": "video",
+    "disease": "Tomato Early Blight",
+    "content_url": "https://www.youtube.com/watch?v=kECabqMxQ-c",
+    "description": "Step-by-step organic methods for preventing and treating early blight in tomato plants without synthetic chemicals.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400"
+  },
+  {
+    "id": 6,
+    "title": "Late Blight Emergency Response",
+    "type": "article",
+    "disease": "Tomato Late Blight",
+    "content_url": "https://vegpath.plantpath.wisc.edu/resources/tomato-late-blight/",
+    "description": "Emergency response protocol when late blight is detected in your tomato crop. Time-critical information for saving your harvest.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": 7,
+    "title": "Leaf Mold in Greenhouse Tomatoes",
+    "type": "video",
+    "disease": "Tomato Leaf Mold",
+    "content_url": "https://www.youtube.com/watch?v=b4O4H0p8B-Q",
+    "description": "How to identify and prevent leaf mold in greenhouse tomato production. Ventilation and humidity management tips.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400"
+  },
+  {
+    "id": 8,
+    "title": "Septoria Leaf Spot Prevention",
+    "type": "article",
+    "disease": "Tomato Septoria Leaf Spot",
+    "content_url": "https://extension.psu.edu/septoria-leaf-spot-of-tomato",
+    "description": "Prevention-focused guide for Septoria leaf spot with emphasis on cultural practices and early detection strategies.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400"
+  },
+  {
+    "id": 9,
+    "title": "Spider Mite Control in Tomatoes",
+    "type": "video",
+    "disease": "Tomato Spider Mites (Two-Spotted)",
+    "content_url": "https://www.youtube.com/watch?v=1bBEV1I28-g",
+    "description": "Biological and chemical control methods for two-spotted spider mites. Introduction to integrated pest management.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400"
+  },
+  {
+    "id": 10,
+    "title": "Target Spot Disease Management",
+    "type": "article",
+    "disease": "Tomato Target Spot",
+    "content_url": "https://edis.ifas.ufl.edu/publication/PP104",
+    "description": "University research-backed guide on managing target spot (Corynespora) in tomato crops.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=400"
+  },
+  {
+    "id": 11,
+    "title": "Yellow Leaf Curl Virus: Whitefly Management",
+    "type": "video",
+    "disease": "Tomato Yellow Leaf Curl Virus",
+    "content_url": "https://www.youtube.com/watch?v=B1-h1V1pL5I",
+    "description": "Critical information on managing whitefly populations to prevent the devastating TYLCV virus in your tomato crop.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": 12,
+    "title": "Tomato Mosaic Virus Prevention",
+    "type": "article",
+    "disease": "Tomato Mosaic Virus",
+    "content_url": "https://extension.umn.edu/diseases/tomato-mosaic-virus",
+    "description": "How to prevent mechanical transmission of this extremely stable virus through proper hygiene and resistant varieties.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400"
+  },
+  {
+    "id": 13,
+    "title": "Healthy Plant Care: Tomato Growing Guide",
+    "type": "article",
+    "disease": "Tomato Healthy",
+    "content_url": "https://extension.umn.edu/vegetables/growing-tomatoes",
+    "description": "Complete guide to growing healthy tomatoes — from seedling to harvest. Covers watering, fertilizing, pruning, and pest prevention.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=400"
+  },
+  {
+    "id": 14,
+    "title": "Healthy Potato Farming Practices",
+    "type": "video",
+    "disease": "Potato Healthy",
+    "content_url": "https://www.youtube.com/watch?v=HntCtz2WexI",
+    "description": "Best practices for growing healthy potatoes including soil preparation, planting depth, hilling, and harvest timing.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1590165482129-1b8b27698780?w=400"
+  },
+  {
+    "id": 15,
+    "title": "Integrated Pest Management for Vegetables",
+    "type": "article",
+    "disease": null,
+    "content_url": "https://ipm.ucanr.edu/agriculture/tomato/",
+    "description": "Comprehensive IPM strategies applicable to all vegetable crops. Learn to balance prevention, monitoring, and treatment.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": 16,
+    "title": "Organic Farming для Beginners",
+    "type": "video",
+    "disease": null,
+    "content_url": "https://www.youtube.com/watch?v=jW0N0_lQh5c",
+    "description": "Introduction to organic farming practices. Learn about natural pest control, composting, companion planting, and soil health.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400"
+  },
+  {
+    "id": 17,
+    "title": "Soil Health and Disease Prevention",
+    "type": "article",
+    "disease": null,
+    "content_url": "https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soils/soil-health",
+    "description": "How healthy soil prevents plant diseases. Guide to soil testing, amendments, and building disease-suppressive soils.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400"
+  },
+  {
+    "id": 18,
+    "title": "Water Management in Farming",
+    "type": "video",
+    "disease": null,
+    "content_url": "https://www.youtube.com/watch?v=Tq_o0Q9c4gM",
+    "description": "Efficient water management techniques including drip irrigation, mulching, and scheduling for optimal plant health.",
+    "language": "en",
+    "thumbnail": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400"
+  }
+]

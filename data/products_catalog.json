@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Copper Oxychloride Fungicide",
+    "price": 450,
+    "usage": "Effective against bacterial and fungal diseases. Mix 2.5g per liter of water and spray on affected plants.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400",
+    "related_diseases": ["Pepper Bell Bacterial Spot", "Tomato Bacterial Spot", "Tomato Late Blight", "Potato Late Blight"]
+  },
+  {
+    "id": 2,
+    "name": "Mancozeb 75% WP",
+    "price": 320,
+    "usage": "Broad-spectrum fungicide. Effective against early blight, late blight, and leaf spots. Apply 2g per liter at 10-day intervals.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400",
+    "related_diseases": ["Potato Early Blight", "Potato Late Blight", "Tomato Early Blight", "Tomato Late Blight", "Tomato Septoria Leaf Spot", "Tomato Target Spot"]
+  },
+  {
+    "id": 3,
+    "name": "Chlorothalonil Fungicide",
+    "price": 580,
+    "usage": "Contact fungicide for preventive disease control. Apply 2g per liter before disease onset. Reapply every 7-10 days.",
+    "image": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400",
+    "related_diseases": ["Tomato Early Blight", "Tomato Leaf Mold", "Tomato Septoria Leaf Spot", "Tomato Target Spot", "Potato Early Blight"]
+  },
+  {
+    "id": 4,
+    "name": "Metalaxyl 35% WS",
+    "price": 680,
+    "usage": "Systemic fungicide specifically for oomycete diseases. Apply as seed treatment or foliar spray at 1.5g per liter.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400",
+    "related_diseases": ["Potato Late Blight", "Tomato Late Blight"]
+  },
+  {
+    "id": 5,
+    "name": "Neem Oil (Organic)",
+    "price": 250,
+    "usage": "Natural pest and disease control. Mix 5ml per liter with a drop of soap as emulsifier. Safe for organic farming.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400",
+    "related_diseases": ["Potato Early Blight", "Tomato Early Blight", "Tomato Spider Mites (Two-Spotted)"]
+  },
+  {
+    "id": 6,
+    "name": "Imidacloprid 17.8% SL",
+    "price": 420,
+    "usage": "Systemic insecticide for whitefly and pest control. Apply 0.5ml per liter. Effective for 2-3 weeks per application.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400",
+    "related_diseases": ["Tomato Yellow Leaf Curl Virus"]
+  },
+  {
+    "id": 7,
+    "name": "Abamectin 1.8% EC (Miticide)",
+    "price": 520,
+    "usage": "Targeted miticide for spider mite control. Apply 0.5ml per liter. Do not mix with other pesticides.",
+    "image": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400",
+    "related_diseases": ["Tomato Spider Mites (Two-Spotted)"]
+  },
+  {
+    "id": 8,
+    "name": "Yellow Sticky Traps (Pack of 20)",
+    "price": 180,
+    "usage": "Monitor and trap whiteflies, aphids, and other flying pests. Place 1 trap per 2 square meters above crop canopy.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400",
+    "related_diseases": ["Tomato Yellow Leaf Curl Virus"]
+  },
+  {
+    "id": 9,
+    "name": "Streptomycin Sulphate",
+    "price": 350,
+    "usage": "Bactericide for bacterial diseases. Dissolve 1g in 10 liters of water. Apply as foliar spray at disease onset.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400",
+    "related_diseases": ["Pepper Bell Bacterial Spot", "Tomato Bacterial Spot"]
+  },
+  {
+    "id": 10,
+    "name": "Trichoderma Viride (Bio-fungicide)",
+    "price": 290,
+    "usage": "Biological control agent. Mix 5g per liter for soil application or 2.5g per liter for foliar spray. Eco-friendly alternative.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400",
+    "related_diseases": ["Potato Early Blight", "Tomato Early Blight", "Tomato Leaf Mold", "Tomato Target Spot"]
+  },
+  {
+    "id": 11,
+    "name": "Insecticidal Soap Concentrate",
+    "price": 220,
+    "usage": "Safe, organic pest control. Dilute 20ml per liter. Effective against soft-bodied insects and mites on contact.",
+    "image": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400",
+    "related_diseases": ["Tomato Spider Mites (Two-Spotted)", "Tomato Yellow Leaf Curl Virus"]
+  },
+  {
+    "id": 12,
+    "name": "NPK 19-19-19 Fertilizer (1kg)",
+    "price": 180,
+    "usage": "Balanced nutrition for healthy plant growth. Apply 5g per plant every 15 days. Strengthens disease resistance.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400",
+    "related_diseases": ["Pepper Bell Healthy", "Potato Healthy", "Tomato Healthy"]
+  },
+  {
+    "id": 13,
+    "name": "Potassium-rich Fertilizer (MOP)",
+    "price": 210,
+    "usage": "Improves disease resistance and fruit quality. Apply 3-5g per plant. Essential for blight-prone areas.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400",
+    "related_diseases": ["Potato Early Blight", "Potato Late Blight", "Tomato Early Blight", "Pepper Bell Healthy", "Potato Healthy", "Tomato Healthy"]
+  },
+  {
+    "id": 14,
+    "name": "Drip Irrigation Kit (50m)",
+    "price": 1250,
+    "usage": "Precision watering system that reduces leaf wetness and disease spread. Saves 30-50% water compared to overhead irrigation.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400",
+    "related_diseases": ["Tomato Leaf Mold", "Tomato Septoria Leaf Spot", "Pepper Bell Bacterial Spot", "Tomato Bacterial Spot"]
+  },
+  {
+    "id": 15,
+    "name": "Reflective Mulch Film (30m roll)",
+    "price": 480,
+    "usage": "Silver reflective mulch repels whiteflies and aphids. Reduces soil splash. Maintains soil moisture and temperature.",
+    "image": "https://images.unsplash.com/photo-1530836176759-bfa64bdc2ea1?w=400",
+    "related_diseases": ["Tomato Yellow Leaf Curl Virus", "Tomato Mosaic Virus"]
+  }
+]

@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: agriassist-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_HOST
+        fromDatabase:
+          name: agriassist-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: agriassist-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: agriassist-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: agriassist-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: agriassist-db
+          property: password
+      - key: FRONTEND_URL
+        value: https://agriassist.netlify.app
+      - key: FLASK_MODEL_URL
+        value: https://agriassist-disease.onrender.com
+      - key: JWT_SECRET
+        generateValue: true
+
+databases:
+  - name: agriassist-db
+    plan: free
+    databaseName: agriassist
+    user: postgres
